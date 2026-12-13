@@ -1,0 +1,7 @@
+py2neo==2021.2.4
+pandas
+matplotlib
+seaborn
+scikit-learn
+python-dotenv
+jupyter
