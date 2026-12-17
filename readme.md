@@ -135,7 +135,7 @@ Final results on the **test set**:
 | Content-based | 0.011 | 0.009 | 0.012 |
 | Collaborative | 0.069 | 0.074 | 0.089 |
 | FastRP + KNN | 0.066 | 0.074 | 0.087 |
-| **Hybrid** | **0.070** | **0.077** | **0.091** |
+| **Hybrid** | **0.070** | **0.080** | **0.092** |
 
 **Findings**
 - The hybrid model performed best, improving on the popularity baseline by roughly 38-42%.
